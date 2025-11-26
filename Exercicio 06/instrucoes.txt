@@ -1,0 +1,10 @@
+6 — Escola de Música: Ordenar alunos
+
+Uma escola quer mostrar os alunos em ordem crescente de idade.
+
+Objetivo:
+Ordenar o array usando sort e renderizar na tela.
+
+Dicas:
+
+  Lembre que sort recebe (a, b) => a.idade - b.idade.

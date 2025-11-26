@@ -1,0 +1,13 @@
+8 — Tech School: Criar lista de tarefas dos alunos
+
+Os alunos têm tarefas com { titulo, feito }.
+Você precisa mostrar apenas tarefas não concluídas.
+
+Objetivo:
+Exibir tarefas com feito === false.
+
+Dicas:
+
+  Um filter resolve.
+  Depois crie <li>.
+  

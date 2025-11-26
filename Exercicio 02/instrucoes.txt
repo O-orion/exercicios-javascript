@@ -1,0 +1,12 @@
+2 — Biblioteca da Carla: Contar livros
+
+Carla tem uma lista de livros com páginas.
+Ela quer saber o total de páginas somadas.
+
+Objetivo:
+Mostrar o total dentro da página, usando reduce.
+
+Dicas:
+
+  O acumulador do reduce deve começar em 0.
+  Pegue apenas a propriedade paginas.

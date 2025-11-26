@@ -1,0 +1,14 @@
+10 — Loja Geek: Criar catálogo com desconto
+
+Uma loja quer criar cards de produtos aplicando um desconto de 10%, mas sem modificar o array original.
+
+Objetivo:
+Gerar um array novo com preço atualizado usando map.
+
+Dicas:
+
+  Não altere o objeto original. 
+  Retorne um novo objeto usando spread:
+  { ...item, preco: item.preco * 0.9 }
+
+  Depois crie os cards.

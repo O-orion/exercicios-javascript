@@ -1,0 +1,13 @@
+1 - Mercado do João: Filtrar produtos
+
+João tem uma pequena mercearia e te entregou uma lista de produtos com preço e categoria.
+Ele quer mostrar apenas produtos mais baratos que R$10 dentro da <div id="app">.
+
+Objetivo:
+Exibir dinamicamente apenas os produtos com preço menor que 10.
+
+Dicas:
+
+  Use filter.
+  Depois percorra o resultado com map ou forEach.
+  Crie elementos usando document.createElement.

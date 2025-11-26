@@ -1,0 +1,12 @@
+4 — Estoque da Ana: Calcular valor total
+
+Ana tem produtos com preço e quantidade.
+Ela quer calcular o valor total em estoque.
+
+Objetivo:
+Multiplicar preço × quantidade e somar tudo com reduce.
+
+Dicas:
+
+  Dentro do reduce multiplique antes de somar.
+  Exiba o resultado em um <p>.

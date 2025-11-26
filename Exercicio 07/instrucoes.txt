@@ -1,0 +1,12 @@
+7 — Restaurante Digital: Verificar estoque
+
+Um restaurante tem ingredientes com nome e quantidade.
+Precisa exibir apenas os ingredientes com quantidade menor ou igual a 3, alertando sobre reposição.
+
+Objetivo:
+Filtrar e renderizar apenas itens com baixo estoque.
+
+Dicas:
+
+  Use <= 3.
+  Inclua visualmente (cor vermelha ou texto).

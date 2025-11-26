@@ -1,0 +1,11 @@
+5 — Clube de Jogos: Filtrar jogos por gênero
+
+Um clube tem uma lista de jogos com título e categoria.
+Eles querem listar apenas jogos "RPG".
+
+Objetivo:
+Criar dinamicamente cards só dos jogos do gênero RPG.
+
+Dicas:
+
+  Depois do filter, monte cards usando <div>.

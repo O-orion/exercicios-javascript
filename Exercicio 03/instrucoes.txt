@@ -1,0 +1,11 @@
+3 — Academia do Marcos: Filtrar alunos ativos
+
+Marcos precisa mostrar somente os alunos que estão com plano ativo.
+
+Objetivo:
+Filtrar os objetos onde ativo === true e criar uma lista na tela.
+
+Dicas:
+
+  filter com comparação booleana.
+  Crie um <ul> e adicione <li> para cada aluno.

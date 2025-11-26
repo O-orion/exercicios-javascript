@@ -1,0 +1,13 @@
+9 — Clube dos Animais: Agrupar espécies
+
+Há vários pets com { nome, especie }.
+O clube quer descobrir quantos são de cada espécie.
+
+Objetivo:
+Usar reduce para criar um objeto de contagem:
+{ cachorro: 3, gato: 2, ... }
+
+Dicas:
+
+  Se a espécie não existe ainda no objeto, inicie com 1.
+  Senão, incremente.
